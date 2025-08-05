@@ -2,12 +2,22 @@
   "functions": {
     "api/send-email.ts": {
       "maxDuration": 10
+    },
+    "api/send-email-resend.ts": {
+      "maxDuration": 10
     }
   },
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
   "rewrites": [
     {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
       "source": "/(.*)",
-      "destination": "/index.html"
+      "destination": "/$1"
     }
   ]
 }
