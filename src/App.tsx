@@ -7,8 +7,8 @@ import FeaturedAreas from './components/FeaturedAreas';
 import About from './components/About';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
-import Footer from './components/Footer';
-import ContactPage from './pages/ContactPage';
+import FooterEnhanced from './components/FooterEnhanced';
+import ContactPageEnhanced from './pages/ContactPageEnhanced';
 import PrivacyPage from './pages/PrivacyPage';
 
 const HomePage = () => (
@@ -20,7 +20,7 @@ const HomePage = () => (
     <About />
     <Testimonials />
     <Contact />
-    <Footer />
+    <FooterEnhanced />
   </>
 );
 function App() {
@@ -29,7 +29,7 @@ function App() {
       <div className="min-h-screen">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/contact" element={<ContactPageEnhanced />} />
           <Route path="/privacy" element={<PrivacyPage />} />
         </Routes>
       </div>
