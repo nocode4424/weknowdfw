@@ -1,5 +1,5 @@
 import React from 'react';
-import { Home, TrendingUp, Key, Users, Calculator, Shield } from 'lucide-react';
+import { Home, TrendingUp, Key, Users, Calculator, Building } from 'lucide-react';
 
 const Services = () => {
   const services = [
